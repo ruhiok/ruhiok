@@ -88,12 +88,14 @@
   <text x="110" y="352" fill="#77786D" font-family="monospace" font-size="14" letter-spacing="3">CODE · CRAFT · CURIOSITY</text>
 
   <!-- Minimal abstract eclipse motif -->
-  <g class="eclipse-orbit">
+  <g transform="translate(1240 214)">
+    <g class="eclipse-orbit">
     <circle class="eclipse-ring" r="87" fill="none" stroke="#B6B3A6" stroke-opacity=".25" stroke-width="1"/>
     <circle r="67" fill="none" stroke="#B6B3A6" stroke-opacity=".42" stroke-width="1"/>
     <circle cx="16" cy="-9" r="49" fill="#D4D0C2" fill-opacity=".07" stroke="#D4D0C2" stroke-opacity=".45" stroke-width="1.4"/>
     <circle cx="35" cy="-25" r="49" fill="#151613"/>
     <path d="M-105 0H-72M72 0h33M0-105v33M0 72v33" stroke="#C8C5B8" stroke-opacity=".45"/>
+    </g>
   </g>
 
   <rect width="1500" height="430" fill="url(#grain)" opacity=".75"/>
