@@ -26,17 +26,17 @@
   <br/><br/>
 
   <a href="https://github.com/ruhioki?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-101827?style=for-the-badge&logo=github&logoColor=DDEBFA" alt="Explore GitHub projects"/>
+    <img src="assets/badge-explore-projects.svg" alt="Explore GitHub projects"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
-    <img src="https://img.shields.io/badge/YouTube-Lewiesz-101827?style=for-the-badge&logo=youtube&logoColor=DDEBFA" alt="YouTube channel"/>
+    <img src="assets/badge-youtube.svg" alt="YouTube channel"/>
   </a>
 
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-6C9DD8?style=flat-square&labelColor=070B13" alt="AI and Data Science"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-9BAFC8?style=flat-square&labelColor=070B13" alt="Computer vision"/>
-  <img src="https://img.shields.io/badge/GPU%20Computing-3D6D9D?style=flat-square&labelColor=070B13" alt="GPU computing"/>
+  <img src="assets/badge-ai-data-science.svg" alt="AI and Data Science"/>
+  <img src="assets/badge-computer-vision.svg" alt="Computer vision"/>
+  <img src="assets/badge-gpu-computing.svg" alt="GPU computing"/>
 
 </div>
 
@@ -149,12 +149,12 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="49%"
-    src="https://github-stats-extended.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&icon_color=6C9DD8&ring_color=6C9DD8&include_all_commits=true"
+    src="https://github-readme-stats.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&icon_color=6C9DD8&include_all_commits=true"
     alt="GitHub profile statistics"
   />
   <img
     width="49%"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&langs_count=8"
     alt="Most used programming languages"
   />
 
@@ -162,7 +162,7 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="70%"
-    src="https://streak-stats.demolab.com?user=ruhioki&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8&stroke=20334A"
+    src="https://streak-stats.demolab.com/?user=ruhioki&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8&stroke=20334A"
     alt="GitHub contribution streak"
   />
 
@@ -172,8 +172,8 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake-dark.svg?v=3"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=3"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake-dark.svg?v=4"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=4"/>
     <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=3" width="100%"/>
   </picture>
 </div>
@@ -197,10 +197,10 @@ I'm also interested in gaming, computer hardware, digital creativity, and educat
 <div align="center">
 
   <a href="https://github.com/ruhioki">
-    <img src="https://img.shields.io/badge/GitHub-ruhioki-101827?style=for-the-badge&logo=github&logoColor=DDEBFA" alt="GitHub profile"/>
+    <img src="assets/badge-connect-github.svg" alt="GitHub profile"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
-    <img src="https://img.shields.io/badge/YouTube-@Lewiesz-101827?style=for-the-badge&logo=youtube&logoColor=8DC9F0" alt="YouTube channel"/>
+    <img src="assets/badge-connect-youtube.svg" alt="YouTube channel"/>
   </a>
 
   <br/><br/>
