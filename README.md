@@ -149,12 +149,12 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&icon_color=969688&ring_color=969688&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&icon_color=969688&ring_color=969688&include_all_commits=true"
     alt="GitHub profile statistics"
   />
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&langs_count=8"
     alt="Most used programming languages"
   />
 
