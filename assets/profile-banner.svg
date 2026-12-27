@@ -31,66 +31,69 @@
         from { transform: translate(0, 0); }
         to { transform: translate(97px, 83px); }
       }
-      .eclipse-orbit { transform-origin: 1240px 214px; animation: eclipse-turn 48s linear infinite; }
       .star-drift { animation: star-drift 90s linear infinite; }
       .nebula-breathe { animation: nebula-breathe 18s ease-in-out infinite; }
-      .eclipse-ring { animation: ring-breathe 7s ease-in-out infinite; }
       .signal-lines { animation: signal-pulse 8s ease-in-out infinite; }
       .grain-motion { animation: grain-drift 32s linear infinite; }
       .light-sweep { animation: light-sweep 13s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .eclipse-orbit, .eclipse-ring, .signal-lines, .grain-motion, .light-sweep, .star-drift, .nebula-breathe { animation: none; }
+        .signal-lines, .grain-motion, .light-sweep, .star-drift, .nebula-breathe { animation: none; }
       }
     </style>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090A09"/>
-      <stop offset=".48" stop-color="#191A17"/>
-      <stop offset="1" stop-color="#080908"/>
+      <stop offset="0" stop-color="#070B13"/>
+      <stop offset=".48" stop-color="#101827"/>
+      <stop offset="1" stop-color="#060910"/>
     </linearGradient>
     <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#77786D"/>
-      <stop offset=".48" stop-color="#E0DED3"/>
-      <stop offset="1" stop-color="#77786D"/>
+      <stop offset="0" stop-color="#52657D"/>
+      <stop offset=".48" stop-color="#DDEBFA"/>
+      <stop offset="1" stop-color="#52657D"/>
     </linearGradient>
     <radialGradient id="nebulaA" cx="78%" cy="48%" r="52%">
-      <stop offset="0" stop-color="#B6B3A6" stop-opacity=".19"/>
-      <stop offset=".42" stop-color="#77786D" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#090A09" stop-opacity="0"/>
+      <stop offset="0" stop-color="#6C9DD8" stop-opacity=".28"/>
+      <stop offset=".42" stop-color="#3D6D9D" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#070B13" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="nebulaB" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#D4D0C2" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#090A09" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8DC9F0" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#070B13" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="saturnBody" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E7E4D9"/>
-      <stop offset=".35" stop-color="#B6B3A6"/>
-      <stop offset=".7" stop-color="#77786D"/>
-      <stop offset="1" stop-color="#34352F"/>
+      <stop offset="0" stop-color="#F1F6FF"/>
+      <stop offset=".35" stop-color="#B8C7D9"/>
+      <stop offset=".7" stop-color="#52657D"/>
+      <stop offset="1" stop-color="#202C40"/>
     </linearGradient>
     <linearGradient id="saturnRing" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#77786D" stop-opacity=".18"/>
-      <stop offset=".22" stop-color="#D4D0C2" stop-opacity=".72"/>
-      <stop offset=".48" stop-color="#969688" stop-opacity=".42"/>
-      <stop offset=".73" stop-color="#E0DED3" stop-opacity=".65"/>
-      <stop offset="1" stop-color="#77786D" stop-opacity=".14"/>
+      <stop offset="0" stop-color="#52657D" stop-opacity=".18"/>
+      <stop offset=".22" stop-color="#D8E6F5" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#9BAFC8" stop-opacity=".42"/>
+      <stop offset=".73" stop-color="#DDEBFA" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#52657D" stop-opacity=".14"/>
     </linearGradient>
     <pattern id="stars" width="173" height="127" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="19" r="1.1" fill="#E7E4D9" opacity=".65"/>
-      <circle cx="73" cy="43" r=".7" fill="#D4D0C2" opacity=".52"/>
-      <circle cx="142" cy="17" r=".8" fill="#E7E4D9" opacity=".4"/>
-      <circle cx="113" cy="91" r="1.1" fill="#E7E4D9" opacity=".5"/>
-      <circle cx="35" cy="110" r=".65" fill="#D4D0C2" opacity=".5"/>
-      <circle cx="159" cy="71" r=".6" fill="#E7E4D9" opacity=".4"/>
+      <circle cx="12" cy="19" r="1.6" fill="#FFFFFF" opacity=".95"/>
+      <circle cx="73" cy="43" r="1.1" fill="#D8E6F5" opacity=".88"/>
+      <circle cx="142" cy="17" r="1.3" fill="#FFFFFF" opacity=".82"/>
+      <circle cx="113" cy="91" r="1.7" fill="#F1F6FF" opacity=".92"/>
+      <circle cx="35" cy="110" r="1" fill="#D8E6F5" opacity=".8"/>
+      <circle cx="159" cy="71" r="1.2" fill="#FFFFFF" opacity=".78"/>
+      <circle cx="48" cy="12" r=".7" fill="#FFFFFF" opacity=".75"/>
+      <circle cx="94" cy="119" r=".8" fill="#C5E8FF" opacity=".78"/>
+      <circle cx="165" cy="106" r=".7" fill="#FFFFFF" opacity=".8"/>
+      <path d="M12 12v9M7.5 16.5h9M142 9v16M134 17h16M113 85v12M107 91h12"
+        stroke="#FFFFFF" stroke-width=".65" stroke-opacity=".58" fill="none"/>
     </pattern>
     <radialGradient id="shade">
-      <stop offset="0" stop-color="#A7A38D" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#A7A38D" stop-opacity="0"/>
+      <stop offset="0" stop-color="#7696BB" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#7696BB" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grain" width="97" height="83" patternUnits="userSpaceOnUse">
-      <circle cx="8" cy="13" r="1" fill="#F1F0E8" opacity=".13"/>
-      <circle cx="49" cy="42" r=".8" fill="#F1F0E8" opacity=".11"/>
-      <circle cx="79" cy="68" r="1" fill="#F1F0E8" opacity=".09"/>
-      <path d="M24 55l4 -2M65 9l5 1M87 29l-3 3" stroke="#D8D5C8" stroke-opacity=".09"/>
+      <circle cx="8" cy="13" r="1" fill="#E5F0FF" opacity=".13"/>
+      <circle cx="49" cy="42" r=".8" fill="#E5F0FF" opacity=".11"/>
+      <circle cx="79" cy="68" r="1" fill="#E5F0FF" opacity=".09"/>
+      <path d="M24 55l4 -2M65 9l5 1M87 29l-3 3" stroke="#BFD3EC" stroke-opacity=".09"/>
     </pattern>
     <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
     <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="12" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.5"/></filter>
@@ -102,54 +105,66 @@
   <ellipse class="nebula-breathe" cx="1190" cy="210" rx="330" ry="190" fill="url(#nebulaB)"/>
   <rect class="star-drift" width="1500" height="430" fill="url(#stars)" opacity=".66"/>
   <ellipse cx="1120" cy="210" rx="360" ry="270" fill="url(#shade)" filter="url(#blur)"/>
-  <ellipse cx="160" cy="80" rx="270" ry="210" fill="#77786D" opacity=".08" filter="url(#blur)"/>
+  <ellipse cx="160" cy="80" rx="270" ry="210" fill="#52657D" opacity=".08" filter="url(#blur)"/>
+
+  <g fill="none" stroke="#F1F6FF" stroke-opacity=".62" stroke-width="1">
+    <path d="M1015 151v14M1008 158h14M1390 112v18M1381 121h18M1115 367v12M1109 373h12"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="1015" cy="158" r="2.1" opacity=".95"/>
+    <circle cx="1390" cy="121" r="2.5" opacity=".95"/>
+    <circle cx="1115" cy="373" r="1.8" opacity=".82"/>
+    <circle cx="1325" cy="64" r="1.5" opacity=".8"/>
+    <circle cx="1450" cy="268" r="1.6" opacity=".88"/>
+  </g>
 
   <!-- Quiet, distressed frame details -->
-  <path d="M0 26H235l10 3h90M0 33H120M1500 25h-170l-12 4h-95M1500 34h-110" fill="none" stroke="#B6B3A6" stroke-opacity=".45"/>
-  <path d="M0 405h170l8-3h55M1500 403h-210l-8 3h-90" fill="none" stroke="#B6B3A6" stroke-opacity=".32"/>
-  <path d="M60 70l14 9-9 13M1420 74l-12 9 7 12M80 356l10-7 7 11M1405 354l-9-8-9 10" fill="none" stroke="#A6A392" stroke-opacity=".45" stroke-width="1.4"/>
+  <path d="M0 26H235l10 3h90M0 33H120M1500 25h-170l-12 4h-95M1500 34h-110" fill="none" stroke="#B8C7D9" stroke-opacity=".45"/>
+  <path d="M0 405h170l8-3h55M1500 403h-210l-8 3h-90" fill="none" stroke="#B8C7D9" stroke-opacity=".32"/>
+  <path d="M60 70l14 9-9 13M1420 74l-12 9 7 12M80 356l10-7 7 11M1405 354l-9-8-9 10" fill="none" stroke="#8FA6C4" stroke-opacity=".45" stroke-width="1.4"/>
 
   <!-- Abstract monochrome signal / waveform -->
-  <g class="signal-lines" fill="none" stroke="#969688" stroke-opacity=".25">
+  <g class="signal-lines" fill="none" stroke="#9BAFC8" stroke-opacity=".25">
     <path d="M920 90h70l14-12h62l10 10h55l15-17h95"/>
     <path d="M930 100h48l10 8h74l12-11h48l10 8h85"/>
     <path d="M1020 324h50l14-12h52l12 9h74l12-13h112"/>
     <path d="M1000 337h72l10 7h65l12-8h70"/>
   </g>
-  <g fill="#C4C1B3" opacity=".45">
+  <g fill="#C9DDF5" opacity=".45">
     <circle cx="1070" cy="78" r="2.5"/><circle cx="1210" cy="99" r="2"/><circle cx="1260" cy="312" r="2.5"/><circle cx="1130" cy="344" r="2"/>
   </g>
 
   <!-- Main typography -->
   <g filter="url(#rough)">
-    <text x="105" y="180" fill="#E7E4D9" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-weight="700" letter-spacing="-2">ruhioki</text>
+    <text x="105" y="180" fill="#F1F6FF" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-weight="700" letter-spacing="-2">ruhioki</text>
   </g>
   <path d="M110 205h305" stroke="url(#steel)" stroke-width="2"/>
-  <path d="M110 212h84" stroke="#969688" stroke-width="1" opacity=".55"/>
-  <text x="110" y="260" fill="#D7D4C9" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="5">AI  /  DATA SCIENCE</text>
-  <text x="110" y="301" fill="#A9A79A" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Building quietly. Improving constantly.</text>
-  <text x="110" y="352" fill="#77786D" font-family="monospace" font-size="14" letter-spacing="3">CODE · CRAFT · CURIOSITY</text>
+  <path d="M110 212h84" stroke="#9BAFC8" stroke-width="1" opacity=".55"/>
+  <text x="110" y="260" fill="#D9E5F4" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="5">AI  /  DATA SCIENCE</text>
+  <text x="110" y="301" fill="#AFC1D8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Building quietly. Improving constantly.</text>
+  <text x="110" y="352" fill="#52657D" font-family="monospace" font-size="14" letter-spacing="3">CODE · CRAFT · CURIOSITY</text>
 
-  <!-- Saturn: restrained monochrome planet and rings -->
+  <!-- Saturn: fixed rings, icy highlights, and a subtle cosmic halo -->
+  <ellipse cx="1235" cy="216" rx="175" ry="150" fill="#4C86C8" opacity=".055" filter="url(#blur)"/>
   <g transform="translate(1235 216)">
-    <g class="eclipse-orbit">
-      <ellipse cx="0" cy="0" rx="118" ry="38" transform="rotate(-17)" fill="none" stroke="#77786D" stroke-opacity=".3" stroke-width="18"/>
+    <g>
+      <ellipse cx="0" cy="0" rx="118" ry="38" transform="rotate(-17)" fill="none" stroke="#52657D" stroke-opacity=".3" stroke-width="18"/>
       <ellipse cx="0" cy="0" rx="118" ry="38" transform="rotate(-17)" fill="none" stroke="url(#saturnRing)" stroke-width="13"/>
-      <ellipse cx="0" cy="0" rx="98" ry="30" transform="rotate(-17)" fill="none" stroke="#E0DED3" stroke-opacity=".32" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="98" ry="30" transform="rotate(-17)" fill="none" stroke="#DDEBFA" stroke-opacity=".32" stroke-width="1.5"/>
     </g>
     <circle r="58" fill="url(#saturnBody)"/>
-    <path d="M-53 -13 Q0 -30 53 -13" fill="none" stroke="#34352F" stroke-opacity=".55" stroke-width="7"/>
-    <path d="M-57 4 Q0 -7 57 4" fill="none" stroke="#E7E4D9" stroke-opacity=".3" stroke-width="4"/>
-    <path d="M-48 24 Q0 38 48 24" fill="none" stroke="#34352F" stroke-opacity=".48" stroke-width="6"/>
-    <ellipse cx="-17" cy="-22" rx="22" ry="8" transform="rotate(-25)" fill="#E7E4D9" opacity=".12"/>
-    <path d="M-111 -31 Q-50 -60 15 -43" fill="none" stroke="#E7E4D9" stroke-opacity=".22" stroke-width="2"/>
-    <path d="M-90 38 Q0 67 92 22" fill="none" stroke="#77786D" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M-53 -13 Q0 -30 53 -13" fill="none" stroke="#202C40" stroke-opacity=".55" stroke-width="7"/>
+    <path d="M-57 4 Q0 -7 57 4" fill="none" stroke="#F1F6FF" stroke-opacity=".3" stroke-width="4"/>
+    <path d="M-48 24 Q0 38 48 24" fill="none" stroke="#202C40" stroke-opacity=".48" stroke-width="6"/>
+    <ellipse cx="-17" cy="-22" rx="22" ry="8" transform="rotate(-25)" fill="#F1F6FF" opacity=".12"/>
+    <path d="M-111 -31 Q-50 -60 15 -43" fill="none" stroke="#F1F6FF" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M-90 38 Q0 67 92 22" fill="none" stroke="#52657D" stroke-opacity=".7" stroke-width="2"/>
   </g>
 
   <rect width="1500" height="430" fill="url(#grain)" opacity=".75"/>
-  <path d="M0 0h1500M0 429h1500" stroke="#C4C1B3" stroke-opacity=".35"/>
+  <path d="M0 0h1500M0 429h1500" stroke="#C9DDF5" stroke-opacity=".35"/>
   <g class="light-sweep" pointer-events="none">
-    <path d="M0 0 L210 0 L640 430 L430 430 Z" fill="#E7E4D9" opacity=".035"/>
-    <path d="M0 0 L12 0 L442 430 L430 430 Z" fill="#E7E4D9" opacity=".09"/>
+    <path d="M0 0 L210 0 L640 430 L430 430 Z" fill="#F1F6FF" opacity=".035"/>
+    <path d="M0 0 L12 0 L442 430 L430 430 Z" fill="#F1F6FF" opacity=".09"/>
   </g>
 </svg>
