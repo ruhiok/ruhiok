@@ -1,5 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430">
   <defs>
+    <style>
+      @keyframes eclipse-turn {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes ring-breathe {
+        0%, 100% { opacity: .28; stroke-width: 1; }
+        50% { opacity: .68; stroke-width: 1.8; }
+      }
+      @keyframes light-sweep {
+        0% { transform: translateX(-420px); opacity: 0; }
+        12% { opacity: .22; }
+        58% { opacity: .12; }
+        75%, 100% { transform: translateX(1650px); opacity: 0; }
+      }
+      @keyframes signal-pulse {
+        0%, 100% { opacity: .16; }
+        50% { opacity: .48; }
+      }
+      @keyframes grain-drift {
+        from { transform: translate(0, 0); }
+        to { transform: translate(97px, 83px); }
+      }
+      .eclipse-orbit { transform-origin: 1240px 214px; animation: eclipse-turn 48s linear infinite; }
+      .eclipse-ring { animation: ring-breathe 7s ease-in-out infinite; }
+      .signal-lines { animation: signal-pulse 8s ease-in-out infinite; }
+      .grain-motion { animation: grain-drift 32s linear infinite; }
+      .light-sweep { animation: light-sweep 13s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .eclipse-orbit, .eclipse-ring, .signal-lines, .grain-motion, .light-sweep { animation: none; }
+      }
+    </style>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#090A09"/>
       <stop offset=".48" stop-color="#191A17"/>
@@ -25,7 +57,7 @@
   </defs>
 
   <rect width="1500" height="430" fill="url(#bg)"/>
-  <rect width="1500" height="430" fill="url(#grain)"/>
+  <rect class="grain-motion" width="1500" height="430" fill="url(#grain)"/>
   <ellipse cx="1120" cy="210" rx="360" ry="270" fill="url(#shade)" filter="url(#blur)"/>
   <ellipse cx="160" cy="80" rx="270" ry="210" fill="#77786D" opacity=".08" filter="url(#blur)"/>
 
@@ -35,7 +67,7 @@
   <path d="M60 70l14 9-9 13M1420 74l-12 9 7 12M80 356l10-7 7 11M1405 354l-9-8-9 10" fill="none" stroke="#A6A392" stroke-opacity=".45" stroke-width="1.4"/>
 
   <!-- Abstract monochrome signal / waveform -->
-  <g fill="none" stroke="#969688" stroke-opacity=".25">
+  <g class="signal-lines" fill="none" stroke="#969688" stroke-opacity=".25">
     <path d="M920 90h70l14-12h62l10 10h55l15-17h95"/>
     <path d="M930 100h48l10 8h74l12-11h48l10 8h85"/>
     <path d="M1020 324h50l14-12h52l12 9h74l12-13h112"/>
@@ -56,8 +88,8 @@
   <text x="110" y="352" fill="#77786D" font-family="monospace" font-size="14" letter-spacing="3">CODE · CRAFT · CURIOSITY</text>
 
   <!-- Minimal abstract eclipse motif -->
-  <g transform="translate(1240 214)">
-    <circle r="87" fill="none" stroke="#B6B3A6" stroke-opacity=".25" stroke-width="1"/>
+  <g class="eclipse-orbit">
+    <circle class="eclipse-ring" r="87" fill="none" stroke="#B6B3A6" stroke-opacity=".25" stroke-width="1"/>
     <circle r="67" fill="none" stroke="#B6B3A6" stroke-opacity=".42" stroke-width="1"/>
     <circle cx="16" cy="-9" r="49" fill="#D4D0C2" fill-opacity=".07" stroke="#D4D0C2" stroke-opacity=".45" stroke-width="1.4"/>
     <circle cx="35" cy="-25" r="49" fill="#151613"/>
@@ -66,4 +98,8 @@
 
   <rect width="1500" height="430" fill="url(#grain)" opacity=".75"/>
   <path d="M0 0h1500M0 429h1500" stroke="#C4C1B3" stroke-opacity=".35"/>
+  <g class="light-sweep" pointer-events="none">
+    <path d="M0 0 L210 0 L640 430 L430 430 Z" fill="#E7E4D9" opacity=".035"/>
+    <path d="M0 0 L12 0 L442 430 L430 430 Z" fill="#E7E4D9" opacity=".09"/>
+  </g>
 </svg>
