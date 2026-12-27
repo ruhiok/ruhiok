@@ -6,7 +6,7 @@
 <div align="center">
 
   <img
-    src="assets/profile-banner.svg?v=2"
+    src="assets/profile-banner.svg?v=3"
     width="100%"
     alt="ruhiok — AI and Data Science, midnight-blue Saturn galaxy theme"
   />
