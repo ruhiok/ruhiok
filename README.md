@@ -172,9 +172,9 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake-dark.svg?v=3"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=3"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=3" width="100%"/>
   </picture>
 </div>
 
