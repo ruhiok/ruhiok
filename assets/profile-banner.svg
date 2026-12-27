@@ -136,7 +136,7 @@
 
   <!-- Main typography -->
   <g filter="url(#rough)">
-    <text x="105" y="180" fill="#F1F6FF" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-weight="700" letter-spacing="-2">ruhioki</text>
+    <text x="105" y="180" fill="#F1F6FF" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-weight="700" letter-spacing="-2">ruhiok</text>
   </g>
   <path d="M110 205h305" stroke="url(#steel)" stroke-width="2"/>
   <path d="M110 212h84" stroke="#9BAFC8" stroke-width="1" opacity=".55"/>
