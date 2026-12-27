@@ -1,6 +1,6 @@
 <!--
   ruhioki | AI & Data Science portfolio
-  Palette: Ink #090A09 · Charcoal #191A17 · Bone #E7E4D9 · Stone #969688
+  Palette: Midnight #070B13 · Navy #101827 · Ice #DDEBFA · Galaxy Blue #6C9DD8
 -->
 
 <div align="center">
@@ -8,13 +8,13 @@
   <img
     src="assets/profile-banner.svg"
     width="100%"
-    alt="ruhioki — AI and Data Science, dark monochrome editorial theme"
+    alt="ruhioki — AI and Data Science, midnight-blue Saturn galaxy theme"
   />
 
   <br/>
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=850&color=E0DED3&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Data+Science;Building+practical+software+projects;Exploring+computer+vision+%26+machine+learning;Learning+algorithms%2C+data+%26+GPU+computing;Curiosity+into+code"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=850&color=DDEBFA&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Data+Science;Building+practical+software+projects;Exploring+computer+vision+%26+machine+learning;Learning+algorithms%2C+data+%26+GPU+computing;Curiosity+into+code"
     alt="Animated developer introduction"
   />
 
@@ -26,17 +26,17 @@
   <br/><br/>
 
   <a href="https://github.com/ruhioki?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="Explore GitHub projects"/>
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-101827?style=for-the-badge&logo=github&logoColor=DDEBFA" alt="Explore GitHub projects"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
-    <img src="https://img.shields.io/badge/YouTube-Lewiesz-161B22?style=for-the-badge&logo=youtube&logoColor=E0DED3" alt="YouTube channel"/>
+    <img src="https://img.shields.io/badge/YouTube-Lewiesz-101827?style=for-the-badge&logo=youtube&logoColor=DDEBFA" alt="YouTube channel"/>
   </a>
 
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-969688?style=flat-square&labelColor=0D1117" alt="AI and Data Science"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-B6B3A6?style=flat-square&labelColor=0D1117" alt="Computer vision"/>
-  <img src="https://img.shields.io/badge/GPU%20Computing-77786D?style=flat-square&labelColor=0D1117" alt="GPU computing"/>
+  <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-6C9DD8?style=flat-square&labelColor=070B13" alt="AI and Data Science"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-9BAFC8?style=flat-square&labelColor=070B13" alt="Computer vision"/>
+  <img src="https://img.shields.io/badge/GPU%20Computing-3D6D9D?style=flat-square&labelColor=070B13" alt="GPU computing"/>
 
 </div>
 
@@ -149,12 +149,12 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="49%"
-    src="https://github-stats-extended.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&icon_color=969688&ring_color=969688&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DDEBFA&text_color=C4C1B3&icon_color=969688&ring_color=969688&include_all_commits=true"
     alt="GitHub profile statistics"
   />
   <img
     width="49%"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=0D1117&title_color=E0DED3&text_color=C4C1B3&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=0D1117&title_color=DDEBFA&text_color=C4C1B3&langs_count=8"
     alt="Most used programming languages"
   />
 
@@ -162,7 +162,7 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="70%"
-    src="https://streak-stats.demolab.com?user=ruhioki&hide_border=true&background=090A09&ring=969688&fire=C4C1B3&currStreakLabel=E0DED3&sideLabels=C4C1B3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=77786D&stroke=30302B"
+    src="https://streak-stats.demolab.com?user=ruhioki&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8&stroke=20334A"
     alt="GitHub contribution streak"
   />
 
@@ -197,10 +197,10 @@ I'm also interested in gaming, computer hardware, digital creativity, and educat
 <div align="center">
 
   <a href="https://github.com/ruhioki">
-    <img src="https://img.shields.io/badge/GitHub-ruhioki-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub profile"/>
+    <img src="https://img.shields.io/badge/GitHub-ruhioki-101827?style=for-the-badge&logo=github&logoColor=DDEBFA" alt="GitHub profile"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
-    <img src="https://img.shields.io/badge/YouTube-@Lewiesz-161B22?style=for-the-badge&logo=youtube&logoColor=EC4899" alt="YouTube channel"/>
+    <img src="https://img.shields.io/badge/YouTube-@Lewiesz-101827?style=for-the-badge&logo=youtube&logoColor=8DC9F0" alt="YouTube channel"/>
   </a>
 
   <br/><br/>
@@ -210,5 +210,5 @@ I'm also interested in gaming, computer hardware, digital creativity, and educat
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A09,40:474740,75:969688,100:090A09&height=130&section=footer" width="100%" alt="Monochrome charcoal footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B13,40:20334A,75:6C9DD8,100:070B13&height=130&section=footer" width="100%" alt="Midnight-blue galaxy footer"/>
 </div>
