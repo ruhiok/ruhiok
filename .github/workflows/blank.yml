@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: ruhioki
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23969688&color_dots=%23090A09,%23191917,%23474740,%23969688,%23E0DED3
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23C4C1B3&color_dots=%23090A09,%23191917,%23474740,%23969688,%23E0DED3
+            dist/github-contribution-grid-snake.svg?color_snake=%236C9DD8&color_dots=%23070B13,%23101827,%2320334A,%236C9DD8,%23DDEBFA
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23B8C7D9&color_dots=%23070B13,%23101827,%2320334A,%236C9DD8,%23DDEBFA
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v4
