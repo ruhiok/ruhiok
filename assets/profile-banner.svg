@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430">
   <defs>
     <style>
+      @keyframes star-drift {
+        from { transform: translate(0, 0); }
+        to { transform: translate(-173px, 127px); }
+      }
+      @keyframes nebula-breathe {
+        0%, 100% { opacity: .5; }
+        50% { opacity: 1; }
+      }
       @keyframes eclipse-turn {
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
@@ -24,12 +32,14 @@
         to { transform: translate(97px, 83px); }
       }
       .eclipse-orbit { transform-origin: 1240px 214px; animation: eclipse-turn 48s linear infinite; }
+      .star-drift { animation: star-drift 90s linear infinite; }
+      .nebula-breathe { animation: nebula-breathe 18s ease-in-out infinite; }
       .eclipse-ring { animation: ring-breathe 7s ease-in-out infinite; }
       .signal-lines { animation: signal-pulse 8s ease-in-out infinite; }
       .grain-motion { animation: grain-drift 32s linear infinite; }
       .light-sweep { animation: light-sweep 13s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .eclipse-orbit, .eclipse-ring, .signal-lines, .grain-motion, .light-sweep { animation: none; }
+        .eclipse-orbit, .eclipse-ring, .signal-lines, .grain-motion, .light-sweep, .star-drift, .nebula-breathe { animation: none; }
       }
     </style>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -42,6 +52,36 @@
       <stop offset=".48" stop-color="#E0DED3"/>
       <stop offset="1" stop-color="#77786D"/>
     </linearGradient>
+    <radialGradient id="nebulaA" cx="78%" cy="48%" r="52%">
+      <stop offset="0" stop-color="#B6B3A6" stop-opacity=".19"/>
+      <stop offset=".42" stop-color="#77786D" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#090A09" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#D4D0C2" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#090A09" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="saturnBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7E4D9"/>
+      <stop offset=".35" stop-color="#B6B3A6"/>
+      <stop offset=".7" stop-color="#77786D"/>
+      <stop offset="1" stop-color="#34352F"/>
+    </linearGradient>
+    <linearGradient id="saturnRing" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#77786D" stop-opacity=".18"/>
+      <stop offset=".22" stop-color="#D4D0C2" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#969688" stop-opacity=".42"/>
+      <stop offset=".73" stop-color="#E0DED3" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#77786D" stop-opacity=".14"/>
+    </linearGradient>
+    <pattern id="stars" width="173" height="127" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="19" r="1.1" fill="#E7E4D9" opacity=".65"/>
+      <circle cx="73" cy="43" r=".7" fill="#D4D0C2" opacity=".52"/>
+      <circle cx="142" cy="17" r=".8" fill="#E7E4D9" opacity=".4"/>
+      <circle cx="113" cy="91" r="1.1" fill="#E7E4D9" opacity=".5"/>
+      <circle cx="35" cy="110" r=".65" fill="#D4D0C2" opacity=".5"/>
+      <circle cx="159" cy="71" r=".6" fill="#E7E4D9" opacity=".4"/>
+    </pattern>
     <radialGradient id="shade">
       <stop offset="0" stop-color="#A7A38D" stop-opacity=".18"/>
       <stop offset="1" stop-color="#A7A38D" stop-opacity="0"/>
@@ -58,6 +98,9 @@
 
   <rect width="1500" height="430" fill="url(#bg)"/>
   <rect class="grain-motion" width="1500" height="430" fill="url(#grain)"/>
+  <rect width="1500" height="430" fill="url(#nebulaA)"/>
+  <ellipse class="nebula-breathe" cx="1190" cy="210" rx="330" ry="190" fill="url(#nebulaB)"/>
+  <rect class="star-drift" width="1500" height="430" fill="url(#stars)" opacity=".66"/>
   <ellipse cx="1120" cy="210" rx="360" ry="270" fill="url(#shade)" filter="url(#blur)"/>
   <ellipse cx="160" cy="80" rx="270" ry="210" fill="#77786D" opacity=".08" filter="url(#blur)"/>
 
@@ -87,15 +130,20 @@
   <text x="110" y="301" fill="#A9A79A" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Building quietly. Improving constantly.</text>
   <text x="110" y="352" fill="#77786D" font-family="monospace" font-size="14" letter-spacing="3">CODE · CRAFT · CURIOSITY</text>
 
-  <!-- Minimal abstract eclipse motif -->
-  <g transform="translate(1240 214)">
+  <!-- Saturn: restrained monochrome planet and rings -->
+  <g transform="translate(1235 216)">
     <g class="eclipse-orbit">
-    <circle class="eclipse-ring" r="87" fill="none" stroke="#B6B3A6" stroke-opacity=".25" stroke-width="1"/>
-    <circle r="67" fill="none" stroke="#B6B3A6" stroke-opacity=".42" stroke-width="1"/>
-    <circle cx="16" cy="-9" r="49" fill="#D4D0C2" fill-opacity=".07" stroke="#D4D0C2" stroke-opacity=".45" stroke-width="1.4"/>
-    <circle cx="35" cy="-25" r="49" fill="#151613"/>
-    <path d="M-105 0H-72M72 0h33M0-105v33M0 72v33" stroke="#C8C5B8" stroke-opacity=".45"/>
+      <ellipse cx="0" cy="0" rx="118" ry="38" transform="rotate(-17)" fill="none" stroke="#77786D" stroke-opacity=".3" stroke-width="18"/>
+      <ellipse cx="0" cy="0" rx="118" ry="38" transform="rotate(-17)" fill="none" stroke="url(#saturnRing)" stroke-width="13"/>
+      <ellipse cx="0" cy="0" rx="98" ry="30" transform="rotate(-17)" fill="none" stroke="#E0DED3" stroke-opacity=".32" stroke-width="1.5"/>
     </g>
+    <circle r="58" fill="url(#saturnBody)"/>
+    <path d="M-53 -13 Q0 -30 53 -13" fill="none" stroke="#34352F" stroke-opacity=".55" stroke-width="7"/>
+    <path d="M-57 4 Q0 -7 57 4" fill="none" stroke="#E7E4D9" stroke-opacity=".3" stroke-width="4"/>
+    <path d="M-48 24 Q0 38 48 24" fill="none" stroke="#34352F" stroke-opacity=".48" stroke-width="6"/>
+    <ellipse cx="-17" cy="-22" rx="22" ry="8" transform="rotate(-25)" fill="#E7E4D9" opacity=".12"/>
+    <path d="M-111 -31 Q-50 -60 15 -43" fill="none" stroke="#E7E4D9" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M-90 38 Q0 67 92 22" fill="none" stroke="#77786D" stroke-opacity=".7" stroke-width="2"/>
   </g>
 
   <rect width="1500" height="430" fill="url(#grain)" opacity=".75"/>
