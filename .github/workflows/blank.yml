@@ -21,7 +21,7 @@ jobs:
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
-          github_user_name: ruhioki
+          github_user_name: ruhiok
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%236C9DD8&color_dots=%23070B13,%23101827,%2320334A,%236C9DD8,%23DDEBFA
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23B8C7D9&color_dots=%23070B13,%23101827,%2320334A,%236C9DD8,%23DDEBFA
