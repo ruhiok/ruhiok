@@ -149,12 +149,12 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=ruhioki&show_icons=true&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&icon_color=6C9DD8&include_all_commits=true"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruhioki&theme=github_dark"
     alt="GitHub profile statistics"
   />
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruhioki&layout=compact&hide_border=true&bg_color=070B13&title_color=DDEBFA&text_color=B8C7D9&langs_count=8"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruhioki&theme=github_dark"
     alt="Most used programming languages"
   />
 
@@ -162,7 +162,7 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="70%"
-    src="https://streak-stats.demolab.com/?user=ruhioki&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8&stroke=20334A"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ruhioki&theme=github-dark-blue&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8"
     alt="GitHub contribution streak"
   />
 
