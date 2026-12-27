@@ -1,5 +1,5 @@
 <!--
-  ruhioki | AI & Data Science portfolio
+  ruhiok | AI & Data Science portfolio
   Palette: Midnight #070B13 · Navy #101827 · Ice #DDEBFA · Galaxy Blue #6C9DD8
 -->
 
@@ -8,7 +8,7 @@
   <img
     src="assets/profile-banner.svg"
     width="100%"
-    alt="ruhioki — AI and Data Science, midnight-blue Saturn galaxy theme"
+    alt="ruhiok — AI and Data Science, midnight-blue Saturn galaxy theme"
   />
 
   <br/>
@@ -20,12 +20,12 @@
 
   <br/><br/>
 
-  <a href="https://github.com/ruhioki/VisionForge-AI/actions/workflows/tests.yml"><img src="https://github.com/ruhioki/VisionForge-AI/actions/workflows/tests.yml/badge.svg?branch=main" alt="VisionForge AI tests"/></a>
-  <a href="https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml"><img src="https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml/badge.svg?branch=main" alt="ClientPulse build"/></a>
+  <a href="https://github.com/ruhiok/VisionForge-AI/actions/workflows/tests.yml"><img src="https://github.com/ruhiok/VisionForge-AI/actions/workflows/tests.yml/badge.svg?branch=main" alt="VisionForge AI tests"/></a>
+  <a href="https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml"><img src="https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml/badge.svg?branch=main" alt="ClientPulse build"/></a>
 
   <br/><br/>
 
-  <a href="https://github.com/ruhioki?tab=repositories">
+  <a href="https://github.com/ruhiok?tab=repositories">
     <img src="assets/badge-explore-projects.svg" alt="Explore GitHub projects"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
@@ -44,7 +44,7 @@
 
 ## About Me
 
-Hey, I'm **Mohamed ([@ruhioki](https://github.com/ruhioki))**, an Artificial Intelligence and Data Science student who enjoys turning what I learn into practical software.
+Hey, I'm **Mohamed ([@ruhiok](https://github.com/ruhiok))**, an Artificial Intelligence and Data Science student who enjoys turning what I learn into practical software.
 
 I'm building my foundations in Python, Java, data analysis, algorithms, and machine learning. I'm especially interested in computer vision, GPU technology, and the engineering behind useful developer tools.
 
@@ -62,72 +62,72 @@ I'm building my foundations in Python, Java, data analysis, algorithms, and mach
   <tr>
     <td width="50%" valign="top">
 
-### [VisionForge AI](https://github.com/ruhioki/VisionForge-AI)
+### [VisionForge AI](https://github.com/ruhiok/VisionForge-AI)
 
 **Python · OpenCV · pytest**
 
 A computer-vision toolkit with image analysis, filters, Canny edge detection, histograms, contour detection, batch processing, quality metrics, benchmarks, and optional ONNX classification using a compatible model supplied by the user.
 
-[Repository](https://github.com/ruhioki/VisionForge-AI) · [Browser companion](https://ruhioki.github.io/VisionForge-AI/)
+[Repository](https://github.com/ruhiok/VisionForge-AI) · [Browser companion](https://ruhiok.github.io/VisionForge-AI/)
 
 </td>
     <td width="50%" valign="top">
 
-### [ClientPulse](https://github.com/ruhioki/ClientPulse)
+### [ClientPulse](https://github.com/ruhiok/ClientPulse)
 
 **Java · Fabric · Forge · Gradle**
 
 A multi-version Minecraft Java client project with shared module/settings foundations, HUD features, and client-side configuration interfaces. Compatibility and in-game verification vary by target; see the repository's support matrix.
 
-[Repository](https://github.com/ruhioki/ClientPulse) · [Build workflow](https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml)
+[Repository](https://github.com/ruhiok/ClientPulse) · [Build workflow](https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml)
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### [CleanSight — Data Cleaning](https://github.com/ruhioki/Data-Cleaning-Visualization)
+### [CleanSight — Data Cleaning](https://github.com/ruhiok/Data-Cleaning-Visualization)
 
 **HTML · CSS · JavaScript**
 
 A browser-based workspace for inspecting CSV quality, cleaning values, exploring charts and descriptive statistics, undoing recent changes, and exporting results. Data is processed locally in the browser.
 
-[Repository](https://github.com/ruhioki/Data-Cleaning-Visualization) · [Live demo](https://ruhioki.github.io/Data-Cleaning-Visualization/)
+[Repository](https://github.com/ruhiok/Data-Cleaning-Visualization) · [Live demo](https://ruhiok.github.io/Data-Cleaning-Visualization/)
 
 </td>
     <td width="50%" valign="top">
 
-### [ModelLab — Predictive Modeling](https://github.com/ruhioki/Predictive-Modeling-ML)
+### [ModelLab — Predictive Modeling](https://github.com/ruhiok/Predictive-Modeling-ML)
 
 **Machine Learning · JavaScript · Canvas**
 
 An educational browser playground for training a regression model or a k-nearest-neighbors classifier, inspecting evaluation metrics, comparing predictions, and exporting held-out results.
 
-[Repository](https://github.com/ruhioki/Predictive-Modeling-ML) · [Live demo](https://ruhioki.github.io/Predictive-Modeling-ML/)
+[Repository](https://github.com/ruhiok/Predictive-Modeling-ML) · [Live demo](https://ruhiok.github.io/Predictive-Modeling-ML/)
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### [Atlas EDA](https://github.com/ruhioki/Exploratory-Data-Analysis)
+### [Atlas EDA](https://github.com/ruhiok/Exploratory-Data-Analysis)
 
 **Exploratory Data Analysis · JavaScript**
 
 An interactive CSV analysis workspace with data-quality checks, column profiles, descriptive statistics, distributions, scatter plots, and correlation heatmaps.
 
-[Repository](https://github.com/ruhioki/Exploratory-Data-Analysis) · [Live demo](https://ruhioki.github.io/Exploratory-Data-Analysis/)
+[Repository](https://github.com/ruhiok/Exploratory-Data-Analysis) · [Live demo](https://ruhiok.github.io/Exploratory-Data-Analysis/)
 
 </td>
     <td width="50%" valign="top">
 
-### [NEXUS Intelligence](https://github.com/ruhioki/NEXUS-Intelligence)
+### [NEXUS Intelligence](https://github.com/ruhiok/NEXUS-Intelligence)
 
 **Analytics · Data Visualization · JavaScript**
 
 A browser-based analytics experience for exploring illustrative revenue, cost, estimated profit, category performance, trends, and imported CSV data. Its figures are descriptive, not financial advice or forecasts.
 
-[Repository](https://github.com/ruhioki/NEXUS-Intelligence) · [Live demo](https://ruhioki.github.io/NEXUS-Intelligence/)
+[Repository](https://github.com/ruhiok/NEXUS-Intelligence) · [Live demo](https://ruhiok.github.io/NEXUS-Intelligence/)
 
 </td>
   </tr>
@@ -149,12 +149,12 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="49%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruhioki&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruhiok&theme=github_dark"
     alt="GitHub profile statistics"
   />
   <img
     width="49%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruhioki&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruhiok&theme=github_dark"
     alt="Most used programming languages"
   />
 
@@ -162,7 +162,7 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
   <img
     width="70%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ruhioki&theme=github-dark-blue&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ruhiok&theme=github-dark-blue&hide_border=true&background=070B13&ring=6C9DD8&fire=DDEBFA&currStreakLabel=DDEBFA&sideLabels=B8C7D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BAFC8"
     alt="GitHub contribution streak"
   />
 
@@ -172,13 +172,13 @@ A browser-based analytics experience for exploring illustrative revenue, cost, e
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake-dark.svg?v=4"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=4"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ruhioki/ruhioki/output/github-contribution-grid-snake.svg?v=3" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruhiok/ruhiok/output/github-contribution-grid-snake-dark.svg?v=4"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruhiok/ruhiok/output/github-contribution-grid-snake.svg?v=4"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ruhiok/ruhiok/output/github-contribution-grid-snake.svg?v=3" width="100%"/>
   </picture>
 </div>
 
-<sub>Generated by the profile repository's <a href="https://github.com/ruhioki/ruhioki/blob/main/.github/workflows/blank.yml">Generate Contribution Snake workflow</a>, which publishes its SVGs to the <code>output</code> branch.</sub>
+<sub>Generated by the profile repository's <a href="https://github.com/ruhiok/ruhiok/blob/main/.github/workflows/blank.yml">Generate Contribution Snake workflow</a>, which publishes its SVGs to the <code>output</code> branch.</sub>
 
 ## How I Like to Build
 
@@ -196,7 +196,7 @@ I'm also interested in gaming, computer hardware, digital creativity, and educat
 
 <div align="center">
 
-  <a href="https://github.com/ruhioki">
+  <a href="https://github.com/ruhiok">
     <img src="assets/badge-connect-github.svg" alt="GitHub profile"/>
   </a>
   <a href="https://www.youtube.com/@Lewiesz">
